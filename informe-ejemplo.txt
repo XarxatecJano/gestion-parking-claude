@@ -1,0 +1,3 @@
+Matrícula    Tiempo estacionado (min.)    Cantidad a pagar
+S1234A       20134                        40.27
+4567ABC      4896                         9.79
